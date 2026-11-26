@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "lyricshud",
+  "version": "${version}",
+  "name": "Lyrics HUD",
+  "description": "Napisy z aktualnie granej piosenki w Spotify.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.lyricshud.LyricsHudMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
